@@ -33,7 +33,7 @@
             } else {
               tabSize = $el[`client${firstUpperCase(sizeName)}`];
               const tabStyles = window.getComputedStyle($el);
-              if (sizeName === 'width' && this.tabs.length > 1) {
+              if (sizeName === 'width') {
                 tabSize -= parseFloat(tabStyles.paddingLeft) + parseFloat(tabStyles.paddingRight);
               }
               if (sizeName === 'width') {
