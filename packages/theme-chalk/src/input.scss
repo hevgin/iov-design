@@ -661,6 +661,7 @@ $input-sizes: (
       }
       .el-input__inner {
         height: inherit;
+        line-height: inherit;
         color: $--color-text-4;
       }
       .el-input .el-input__inner {
