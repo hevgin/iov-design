@@ -23,6 +23,11 @@ $select-tag-sizes: (
   display: block;
   cursor: pointer;
 
+  /* 只读状态下仍会聚焦输入框，隐藏浏览器显示的文本插入光标 */
+  .el-input__inner[readonly] {
+    caret-color: transparent;
+  }
+
   /* --- 交互状态 --- */
   &:hover {
     .el-input__inner {
